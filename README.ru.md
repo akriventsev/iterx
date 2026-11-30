@@ -10,6 +10,8 @@
   <code>iterx</code> — библиотека Go без внешних зависимостей для ленивых конвейеров на базе стандартных <code>iter.Seq</code> и <code>iter.Seq2</code>. Требуется Go 1.23 или новее.
 </p>
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/akriventsev/iterx.svg)](https://pkg.go.dev/github.com/akriventsev/iterx)[![CI](https://github.com/akriventsev/iterx/actions/workflows/ci.yml/badge.svg)](https://github.com/akriventsev/iterx/actions/workflows/ci.yml)[![Codecov](https://codecov.io/gh/akriventsev/iterx/branch/main/graph/badge.svg)](https://app.codecov.io/gh/akriventsev/iterx)[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 ## Быстрый старт
 
 ```go

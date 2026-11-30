@@ -10,6 +10,8 @@
   <code>iterx</code> is a zero-dependency Go library for lazy pipelines over standard <code>iter.Seq</code> and <code>iter.Seq2</code>. It requires Go 1.23 or newer.
 </p>
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/akriventsev/iterx.svg)](https://pkg.go.dev/github.com/akriventsev/iterx)[![CI](https://github.com/akriventsev/iterx/actions/workflows/ci.yml/badge.svg)](https://github.com/akriventsev/iterx/actions/workflows/ci.yml)[![Codecov](https://codecov.io/gh/akriventsev/iterx/branch/main/graph/badge.svg)](https://app.codecov.io/gh/akriventsev/iterx)[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 ## Quick start
 
 ```go

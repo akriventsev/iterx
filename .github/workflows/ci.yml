@@ -38,3 +38,14 @@ jobs:
       - name: Smoke-test benchmarks
         working-directory: benchmarks
         run: go test -bench=. -benchtime=1x -benchmem ./...
+      - name: Generate coverage report
+        if: matrix.go-version == 'stable' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: go test -race -coverprofile=coverage.txt ./...
+      - name: Upload coverage reports to Codecov
+        if: matrix.go-version == 'stable' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: codecov/codecov-action@v5
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          files: coverage.txt
+          disable_search: true
+          fail_ci_if_error: true
