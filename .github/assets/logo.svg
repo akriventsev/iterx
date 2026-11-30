@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 955 440" width="955" height="440" role="img" aria-label="iterx — Lazy Pipelines for Go">
+  <style>
+    .wordmark {
+      fill: #0A0C0E;
+    }
+    .tagline {
+      fill: #2E343B;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 18.5px;
+      font-weight: 500;
+      letter-spacing: 1.1px;
+    }
+  </style>
+
+  <defs>
+    <!-- Transparent cutout at the infinity crossing so it works on any background -->
+    <mask id="crossing-cutout">
+      <rect x="0" y="0" width="955" height="440" fill="#FFFFFF" />
+      <line x1="214.6" y1="259.6" x2="293.8" y2="180.4" stroke="#000000" stroke-width="41" stroke-linecap="butt" />
+    </mask>
+  </defs>
+
+  <!-- Infinity-to-Arrow Pipeline Mark (#14B3DB) -->
+  <g>
+    <!-- Under-passing diagonal & bottom loop of right curve (masked at crossing) -->
+    <path
+      d="M 214.60 180.40
+         L 293.80 259.60
+         A 56 56 0 0 0 373.00 259.60"
+      fill="none"
+      stroke="#14B3DB"
+      stroke-width="28"
+      stroke-linecap="butt"
+      mask="url(#crossing-cutout)"
+    />
+
+    <!-- Continuous left loop, over-passing diagonal, top right curve & 90° arrow tip -->
+    <path
+      d="M 214.60 180.40
+         A 56 56 0 1 0 214.60 259.60
+         L 293.80 180.40
+         A 56 56 0 0 1 373.00 180.40
+         L 412.60 220.00
+         L 373.00 259.60"
+      fill="none"
+      stroke="#14B3DB"
+      stroke-width="28"
+      stroke-linecap="butt"
+      stroke-linejoin="miter"
+      stroke-miterlimit="10"
+    />
+
+    <!-- Upper and lower horizontal-cut arrow barbs -->
+    <polygon points="290,115 327.4,115 385,172.6 347.6,172.6" fill="#14B3DB" />
+    <polygon points="290,325 327.4,325 385,267.4 347.6,267.4" fill="#14B3DB" />
+  </g>
+
+  <!-- Geometric Wordmark: "iterx" -->
+  <g class="wordmark">
+    <!-- i -->
+    <circle cx="517.5" cy="145" r="11" />
+    <rect x="508" y="176" width="19" height="102" />
+
+    <!-- t (flush left stem matching original) -->
+    <path d="M 556 148
+             H 575
+             V 176
+             H 593
+             V 192
+             H 575
+             V 251
+             C 575 259 578 262 586 262
+             H 594
+             V 278
+             H 583
+             C 564 278 556 269 556 252
+             Z" />
+
+    <!-- e -->
+    <path fill-rule="evenodd" d="M 646 174
+             C 669 174 683 191 683 220
+             V 232
+             H 627
+             C 629 251 637 263 649 263
+             C 658 263 664 258 667 249
+             L 682 255
+             C 676 271 664 280 648 280
+             C 623 280 608 259 608 227
+             C 608 195 623 174 646 174
+             Z
+             M 646 190
+             C 635 190 628 200 627 217
+             H 664
+             C 663 200 656 190 646 190
+             Z" />
+
+    <!-- r -->
+    <path d="M 702 176
+             H 720
+             V 193
+             C 725 181 734 174 746 174
+             C 749 174 752 174.5 754 175
+             V 193
+             C 751 192 748 191.5 744 191.5
+             C 730 191.5 721 201 721 217
+             V 278
+             H 702
+             Z" />
+
+    <!-- x -->
+    <path d="M 768 176
+             H 790
+             L 808 211
+             L 826 176
+             H 848
+             L 819 226
+             L 849 278
+             H 827
+             L 808 242
+             L 789 278
+             H 767
+             L 797 226
+             Z" />
+  </g>
+
+  <!-- Tagline aligned flush with wordmark edges -->
+  <line x1="508" y1="316" x2="543" y2="316" stroke="#14B3DB" stroke-width="2.5" stroke-linecap="round" />
+  <text x="678" y="322" text-anchor="middle" class="tagline">Lazy Pipelines for Go</text>
+  <line x1="813" y1="316" x2="848" y2="316" stroke="#14B3DB" stroke-width="2.5" stroke-linecap="round" />
+</svg>
